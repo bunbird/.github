@@ -12,7 +12,7 @@ This repository is public on purpose. GitHub applies default community health fi
 | `CONTRIBUTING.md` | Every repository without its own (`platform` keeps its own) |
 | `pull_request_template.md` | Every repository without its own `.github/pull_request_template.md` (`platform` keeps its own) |
 
-A repository's own file always wins over the default. There are no issue templates: the backlog lives in Linear (team BUN).
+A repository's own file always wins over the default. There are no issue templates.
 
 ## Reusable workflows
 
