@@ -11,7 +11,6 @@ This repository is public on purpose. GitHub applies default community health fi
 | `SECURITY.md` | Every repository without its own (`platform` and `plugins` keep theirs) |
 | `CONTRIBUTING.md` | Every repository without its own (`platform` keeps its own) |
 | `pull_request_template.md` | Every repository without its own `.github/pull_request_template.md` (`platform` keeps its own) |
-
 | `.github/ISSUE_TEMPLATE/` (Bug, Feature, Task) | Every repository without its own issue templates |
 
 A repository's own file always wins over the default.

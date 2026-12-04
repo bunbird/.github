@@ -1,6 +1,6 @@
 ## Purpose
 
-<!-- What outcome does this pull request deliver, and why now? Link the Linear issue (BUN-...) if there is one. -->
+<!-- What outcome does this pull request deliver, and why now? Link the issue if there is one. -->
 
 ## Changes
 
